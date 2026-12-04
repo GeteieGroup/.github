@@ -11,9 +11,9 @@ Buyers can consolidate products across **7 specialized industrial portals** into
 | **Cafe Supply Chain** | 300kg Probat Roastery, Aqueous Cups & 100% rPET Cups (86 SKUs) | https://cafesupplychain.com | https://github.com/cafesupplychain |
 | **EcoPack Sourcing** | GRS 4.0 PCR, RecyClass Mono-PE & Cleanroom Bags (53 SKUs) | https://ecopacksourcing.com | https://github.com/EcoPackSourcing |
 | **FidgetSupply** | 140 Ready Molds CNC Metal EDC & Desk Hardware | https://fidgetsupply.com | https://github.com/FidgetSupply |
-| **CarrySourcing** | Cut-and-Sew & 3D 75-Shore-C EVA Active Carry OEM | https://carrysourcing.com | — |
-| **MedalPinSupply** | Zhongshan Custom Enamel Pins, Race Medals & Coins | https://medalpinsupply.com | — |
-| **TowelSourcing** | Dual-Hub Changshu Microfiber & Shenzhen Combed Cotton Towels | https://towelsourcing.com | — |
+| **CarrySourcing** | Cut-and-Sew & 3D 75-Shore-C EVA Active Carry OEM | https://carrysourcing.com | https://github.com/carrysourcing |
+| **MedalPinSupply** | Zhongshan Custom Enamel Pins, Race Medals & Coins | https://medalpinsupply.com | https://github.com/MedalPinSupply |
+| **TowelSourcing** | Dual-Hub Changshu Microfiber & Shenzhen Combed Cotton Towels | https://towelsourcing.com | https://github.com/TowelSourcing |
 
 ### Parent Holding Infrastructure Links
 - **Main Holding Portal:** https://geteie.com
