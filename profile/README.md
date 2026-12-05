@@ -18,6 +18,7 @@ Buyers can consolidate products across **7 specialized industrial portals** into
 ### Parent Holding Infrastructure & Open-Data Hubs
 - **Main Holding Portal:** https://geteie.com/ *(Geteie Group — Integrated China B2B Export & Supply Chain Holding)*
 - **Unified Linktree Hub:** https://linktr.ee/geteie
+- **Pinterest Business Catalogs:** https://www.pinterest.com/geteiegroup/
 - **Issuu Digital Catalogs:** https://issuu.com/geteie
 - **Kaggle Public Datasets (8 Divisions):** https://www.kaggle.com/geteiegroup/datasets
 - **Hugging Face Organization & Datasets:** https://huggingface.co/GeteieGroup
