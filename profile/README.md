@@ -1,6 +1,6 @@
 # Geteie Group — Integrated China B2B Manufacturing & Export Holding
 
-**[Geteie Group](https://geteie.com)** (*Geteie Global Enterprise Trade & Industrial Export Ltd.*) operates an integrated industrial manufacturing and single-contract export consolidation network across **Fujian (Fuzhou), Guangdong (Zhongshan & Shenzhen), Jiangsu (Changshu), and Zhejiang**, serving enterprise importers across **50+ countries**.
+**[Geteie Group](https://geteie.com)** (*Geteie Global Enterprise Trade & Industrial Export Ltd.*) operates an integrated industrial manufacturing and single-contract export consolidation network headquartered in **Fuzhou, Fujian, China**, serving enterprise importers across **50+ countries**.
 
 Buyers can consolidate products across **7 specialized industrial portals** into one **20GP or 40HQ mixed container** under a single Commercial Invoice, Master Bill of Lading, independent **AQL 2.5 PSI quality inspection**, and turnkey **DDP delivery**.
 
